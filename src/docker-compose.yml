@@ -1,0 +1,83 @@
+version: "3.8"
+
+services:
+  lfy-authelia:
+    image: authelia/authelia:4.39.28
+    container_name: lfy-authelia
+    restart: unless-stopped
+    user: "1000:1000"
+    ports:
+      - "19091:9091"
+    volumes:
+      - ./config:/config
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        if [ ! -f /config/configuration.yml ]; then
+          JWT_SECRET=$$(authelia crypto rand --length 64 --charset alphanumeric | sed -n 's/^Random Value: //p')
+          SESSION_SECRET=$$(authelia crypto rand --length 64 --charset alphanumeric | sed -n 's/^Random Value: //p')
+          STORAGE_KEY=$$(authelia crypto rand --length 64 --charset alphanumeric | sed -n 's/^Random Value: //p')
+          [ -n "$${JWT_SECRET}" ] && [ -n "$${SESSION_SECRET}" ] && [ -n "$${STORAGE_KEY}" ]
+          (
+            umask 077
+            if [ ! -f /config/users_database.yml ]; then
+              USER_HASH=$$(authelia crypto hash generate argon2 --profile low-memory --random | sed -n 's/^Digest: //p')
+              [ -n "$${USER_HASH}" ]
+              cat > /config/users_database.yml.tmp <<EOF
+        users:
+          placeholder:
+            disabled: true
+            displayname: 'Initial Placeholder (Edit users_database.yml)'
+            password: '$${USER_HASH}'
+            email: 'admin@example.com'
+            groups:
+              - admins
+        EOF
+              mv /config/users_database.yml.tmp /config/users_database.yml
+            fi
+            cat > /config/configuration.yml.tmp <<EOF
+        server:
+          address: 'tcp://:9091/'
+        log:
+          level: 'info'
+        identity_validation:
+          reset_password:
+            jwt_secret: '$${JWT_SECRET}'
+        authentication_backend:
+          file:
+            path: '/config/users_database.yml'
+        access_control:
+          default_policy: 'deny'
+          rules:
+            - domain: '*.example.com'
+              policy: 'two_factor'
+        session:
+          secret: '$${SESSION_SECRET}'
+          cookies:
+            - domain: 'example.com'
+              authelia_url: 'https://auth.example.com'
+        storage:
+          encryption_key: '$${STORAGE_KEY}'
+          local:
+            path: '/config/db.sqlite3'
+        notifier:
+          filesystem:
+            filename: '/config/notification.txt'
+        EOF
+            mv /config/configuration.yml.tmp /config/configuration.yml
+          )
+        fi
+        exec /app/entrypoint.sh
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "--tries=1", "http://127.0.0.1:9091/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 19091
+    protocol: http

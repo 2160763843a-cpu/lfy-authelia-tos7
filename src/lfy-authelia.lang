@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Authelia（社区打包版）"
+auth = "LFY"
+descript = "开源单点登录（SSO）与多因素认证（2FA / TOTP / WebAuthn）门户，可与 Nginx、Traefik、Caddy、HAProxy 等反向代理协同保护自托管 Web 应用，所有配置与数据库均保存在您的本地 NAS 中。本应用由第三方开发者基于开源项目 Authelia（Apache-2.0）打包，非官方出品。上游项目：https://github.com/authelia/authelia"
+release_note = "1. 首次发布 4.39.28，原样引用官方 Docker Hub 多架构镜像 authelia/authelia:4.39.28（支持 x86_64 / aarch64）。</br>2. 默认以非 root 用户（UID/GID 1000:1000）运行，首次启动自动原子生成随机密钥初始化配置（零硬编码凭据），持久化挂载 ./config:/config，内置 /api/health 健康检查。"
+important = "需先在 TOS 应用中心安装并启用 DockerEngine。默认映射端口 19091（独立认证门户）；首次启动会自动生成含全新随机密钥的最小 configuration.yml 与禁用状态的占位 users_database.yml。正式用于生产 SSO 前，请将 example.com 替换为您的真实域名、使用 authelia crypto hash generate 添加真实用户密码哈希，并部署于 HTTPS 反向代理之后。"
+
+[zh-hk]
+name = "Authelia（社群打包版）"
+auth = "LFY"
+descript = "開源單一登入（SSO）與多因素驗證（2FA / TOTP / WebAuthn）入口網站，可與 Nginx、Traefik、Caddy、HAProxy 等反向代理協同保護自託管 Web 應用，所有設定與資料庫均儲存在您的本地 NAS 中。本應用由第三方開發者基於開源專案 Authelia（Apache-2.0）打包，非官方出品。上游專案：https://github.com/authelia/authelia"
+release_note = "1. 首次發佈 4.39.28，原樣引用官方 Docker Hub 多架構映像 authelia/authelia:4.39.28（支援 x86_64 / aarch64）。</br>2. 預設以非 root 使用者（UID/GID 1000:1000）執行，首次啟動自動原子產生隨機金鑰初始化設定（零硬編碼憑證），持久化掛載 ./config:/config，內建 /api/health 健康檢查。"
+important = "需先在 TOS 應用中心安裝並啟用 DockerEngine。預設對應連接埠 19091（獨立驗證入口）；首次啟動會自動產生含全新隨機金鑰的最小 configuration.yml 與停用狀態的預留 users_database.yml。正式用於生產 SSO 前，請將 example.com 替換為您的真實網域、使用 authelia crypto hash generate 新增真實使用者密碼雜湊，並部署於 HTTPS 反向代理之後。"
+
+[en-us]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[ko-kr]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[ja-jp]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[de-de]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[fr-fr]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[it-it]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[es-es]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[hu-hu]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[pl-pl]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[tr-tr]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[ru-ru]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[pt-pt]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[cs-cz]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[da-dk]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[nl-nl]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[nb-no]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[sv-se]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[el-gr]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[ro-ro]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[th-th]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[vi-vn]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[id-id]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[ar-sa]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."
+
+[he-il]
+name = "Authelia (Community)"
+auth = "LFY"
+descript = "An open-source single sign-on (SSO) and multi-factor authentication (2FA/TOTP/WebAuthn) portal working alongside reverse proxies (Nginx, Traefik, Caddy, HAProxy) to protect self-hosted web apps, keeping all configuration and data on your local NAS. Unofficial third-party package based on the open-source Authelia project (Apache-2.0 License). Upstream: https://github.com/authelia/authelia"
+release_note = "1. Initial release 4.39.28, unmodified packaging of the official Docker Hub multi-arch image authelia/authelia:4.39.28 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot random-secret bootstrap (zero hardcoded secrets), persistent ./config:/config storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 19091 (independent authentication portal). First start auto-generates minimal configuration.yml and a disabled placeholder users_database.yml with fresh random secrets; edit example.com to your real domain, add a real user hash (authelia crypto hash generate), and deploy behind an HTTPS reverse proxy before production SSO use."

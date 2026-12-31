@@ -189,3 +189,11 @@ cd lfy-authelia
 - **打包文件许可证**：本仓库中的 TOS 7 打包配置、构建脚本、原创图标与说明文档（`src/`、`build.sh`、`README.md`）采用 **MIT License** 发布，详见 [LICENSE](./LICENSE)。
 - **上游软件许可证**：上游项目 **Authelia**（<https://github.com/authelia/authelia>，`Copyright 2026 Authelia`）采用 **Apache License, Version 2.0** 开源，完整未删节的 Apache-2.0 许可证全文附于 [LICENSE](./LICENSE)。
 - **未修改原样分发声明**：本应用仅通过 `docker-compose.yml` 引用 Docker Hub 官方发布的 `authelia/authelia:4.39.28` 镜像，未修改或重新编译任何上游 Authelia 源码或二进制文件。
+
+## Privacy Policy
+
+Privacy policy (data stored on your NAS, retention, user rights, security
+measures, third-party sharing, deletion channel):
+https://github.com/2160763843a-cpu/lfy-authelia-tos7/blob/main/PRIVACY.md
+
+Third-party API disclosure: No third-party APIs are called by default. Optional SMTP notifications, if you configure them, go through the mail server you specify.
